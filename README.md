@@ -2,10 +2,10 @@
 
 | Recurso | Enlace |
 |---|---|
-| Repositorio | [github.com/sharkreiza/TREKIA](https://github.com/sharkreiza/TREKIA) |
-| Entrega final | Etiqueta [`v1.0.0`](https://github.com/sharkreiza/TREKIA/releases/tag/v1.0.0) |
-| Rama frontend | [frontend](https://github.com/sharkreiza/TREKIA/tree/frontend) |
-| Rama backend | [Backend](https://github.com/sharkreiza/TREKIA/tree/Backend) |
+| Repositorio | [https://github.com/Madakario/TREKIA](https://github.com/Madakario/TREKIA) |
+| Entrega final | Etiqueta [`v1.0.0`](https://github.com/Madakario/TREKIA/releases/tag/v1.0.0) |
+| Rama frontend | [frontend](https://github.com/Madakario/TREKIA/tree/frontend) |
+| Rama backend | [Backend](https://github.com/Madakario/TREKIA/tree/Backend) |
 | Prototipo en Figma | [Ver prototipo](https://www.figma.com/design/2TYPZLo0IrNCWRyVobiGK7/Sin-t%C3%ADtulo) |
 | Informe EP1 | [Ver informe](docs/Informe-EP1.pdf) |
 
